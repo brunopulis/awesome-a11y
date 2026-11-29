@@ -99,6 +99,7 @@
 |[Accessible Colors](https://accessible-colors.com/)|
 |[Calculateur de Contraste (RGAA Checker)](https://rgaa-checker.com/outils/calculateur-contraste)|Free contrast ratio calculator checking text/background pairs against WCAG 2.1 AA/AAA thresholds, with suggestions for accessible colour adjustments. FR.
 |[Check My Colours](http://www.checkmycolours.com/)|Validator of Color Contrast
+|[ChromaLoom](https://github.com/imgolamrabbani/chromaloom)|Cross-browser MV3 extension for OKLCH color picking, WCAG 2.2 AA/AAA and APCA contrast auditing, and Protanopia/Deuteranopia/Tritanopia/Achromatopsia colorblindness simulation (100% local, zero telemetry).
 |[Color Contrast Checker](https://coolors.co/contrast-checker/112a46-acc8e5) |
 |[Colour Contrast Analyser](https://www.paciellogroup.com/resources/contrastanalyser/)| To test the contrast of your text against its background
 |[Color Oracle](http://colororacle.org/)| App (Mac/Win/Linux) for check colours
