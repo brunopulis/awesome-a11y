@@ -2,6 +2,7 @@
 
 | Tool | Description
 | --- | --- |
+|[a11ied](https://github.com/hypothesi/a11ied)|Accessibility testing CLI: WCAG and ARIA lookup, axe scans, and VoiceOver, NVDA, and TalkBack automation.|
 |[A11Y.css](https://github.com/ffoodd/a11y.css)|This CSS file intends to warn developers about possible risks and mistakes that exist in HTML code
 |[A11yWatch](https://github.com/a11ywatch/a11ywatch)| The powerful web accessibility tool.
 |[a11y-checker](https://github.com/Muhnad/a11y-checker)| Warn about HTML Markup code accessibility issue
