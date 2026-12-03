@@ -97,6 +97,7 @@
 | --- | --- |
 |[a11y-contrast](https://github.com/darekkay/a11y-contrast)| A CLI utility to calculate/verify accessible magic numbers for a color palette
 |[Accessible Colors](https://accessible-colors.com/)|
+|[APCA Color Contrast Checker](https://myonlinetools.top/tools/apca-color-contrast/)|Free, no-login browser-local WCAG 3.0 APCA perceptual color contrast checker with accessible color-pair suggestions.|
 |[Calculateur de Contraste (RGAA Checker)](https://rgaa-checker.com/outils/calculateur-contraste)|Free contrast ratio calculator checking text/background pairs against WCAG 2.1 AA/AAA thresholds, with suggestions for accessible colour adjustments. FR.
 |[Check My Colours](http://www.checkmycolours.com/)|Validator of Color Contrast
 |[Color Contrast Checker](https://coolors.co/contrast-checker/112a46-acc8e5) |
