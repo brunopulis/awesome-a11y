@@ -106,6 +106,7 @@
 |[Simulateur de Daltonisme (RGAA Checker)](https://rgaa-checker.com/outils/simulateur-daltonisme)|Free browser tool that simulates how a page or image is perceived under different types of colour blindness (protanopia, deuteranopia, tritanopia, achromatopsia). FR.
 |[Tanaguru Contrast Finder](http://contrast-finder.tanaguru.com/?lang=en)|Contrast finder that suggests a valid color range
 |[Smart Color Contrast Assistant](https://www.thecolorcontrastchecker.com)| Free, no-login WCAG contrast checker with ML-based accessible color suggestions. Also available as a [Figma plugin](https://www.figma.com/community/plugin/1548100074928472068)|
+|[WCAGScope Contrast Checker](https://wcagscope.com/tools/wcag-contrast-checker)|Free, no-login WCAG 2.2 AA/AAA color contrast checker with live text and UI component previews|
 |[Who Can use](https://whocanuse.com/)||
 
 ### Validators
