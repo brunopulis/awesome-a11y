@@ -3,6 +3,7 @@
 | Tool | Description
 | --- | --- |
 |[A11Y.css](https://github.com/ffoodd/a11y.css)|This CSS file intends to warn developers about possible risks and mistakes that exist in HTML code
+|[A11yRatchet](https://github.com/profalexandrezamboni-ui/a11yratchet-cli)|Deterministic WCAG 2.2 AA and EN 301 549 Chapter 9 CI regression gate (Python CLI, GitHub Action, and zero-login remote MCP server) that ratchets axe-core baselines and exports OASIS SARIF v2.1.0. Open source (MIT).|
 |[A11yWatch](https://github.com/a11ywatch/a11ywatch)| The powerful web accessibility tool.
 |[a11y-checker](https://github.com/Muhnad/a11y-checker)| Warn about HTML Markup code accessibility issue
 |[A11y Starter Kit](https://github.com/thefrontkit/a11y-starter-kit-code)| Free, open-source Next.js starter kit with WCAG 2.1 AA compliant components, keyboard navigation, screen reader support, and reduced motion handling.
