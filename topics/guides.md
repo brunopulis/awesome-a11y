@@ -13,6 +13,7 @@
 | [ACT-Rules Community](https://act-rules.github.io/rules/) | EN |
 | [APG Gherkin](https://github.com/AFixt/apg-gherkin) | EN |
 | [Awesome A11y Vue](https://github.com/vue-a11y/awesome-a11y-vue) | EN |
+| [Calm UX Checklist - Neurodivergent & ADHD-Friendly Design Rubric](https://github.com/gennay-tech/calm-ux-checklist) | EN |
 | [Easy Checks - A First Review of Web Accessibility](http://www.w3.org/WAI/eval/preliminary.html) | EN |
 | [eMAG - Modelo de Acessibilidade em Governo Eletrônico](http://emag.governoeletronico.gov.br/) | PT-BR |
 | [Horcel -  Guia de Recomendações de Design Inclusivo para pessoas com TDAH, dislexia, discalculia e disortografia](https://horcel.wiki.br/)|PT-BR|
