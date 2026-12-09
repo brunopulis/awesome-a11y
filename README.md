@@ -252,7 +252,7 @@ Professional certifications in accessibility
 - [Hidde](https://hidde.blog/)
 - [Karl Groves](https://karlgroves.com/category/accessibility)
 - [Léonie Watson Blog](http://tink.uk/)
-- [Lívia Gabos](https://liviagabos.com/)
+- [Lívia Gabos](https://liviagabos.com.br/)
 - [Luis Garcia](https://www.garcialo.com/)
 - [Marcelo Sales](https://medium.com/@msales)
 - [Marco Zehe](https://www.marcozehe.de/)
