@@ -266,7 +266,6 @@ Professional certifications in accessibility
 
 ## Podcasts
 
-- [A11y Rules](https://a11yrules.com/)
 - [Accessibility Craft](https://accessibilitycraft.com/)
 - [NPR Throughline: A.D.A. Now!](https://www.npr.org/2020/07/27/895896462/a-d-a-now)
 
@@ -519,7 +518,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [A11yProject](https://github.com/a11yproject/a11yproject.com)
 - [AIIY.js](http://allyjs.io/)
 - [Accessibility section - jQuery Plugins using ARIA](http://a11y.nicolas-hoffmann.net/)
-- [Accessibility for Teams](https://accessibility.digital.gov/)
+- [Accessibility for Teams](https://digital.gov/guides/accessibility-for-teams)
 - [Accessibility Awareness Lab Resources](https://www.deque.com/empathy-lab-online/)
 - [Alix](https://github.com/ireade/alix)
 - [Atalan - Digital Accessibility: How can we help](https://atalan.fr/agissons/en/index.html)
