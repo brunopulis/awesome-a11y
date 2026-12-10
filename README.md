@@ -570,6 +570,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [BA II Plus Accessible Calculator](https://github.com/shankar1593/accessible_tools)
 - [Checka11y.css](https://checka11y.jackdomleo.dev)
 - [Chrome extension: IBM Equal Access Accessibility Checker](https://chrome.google.com/webstore/detail/ibm-equal-access-accessib/lkcagbfjnkomcinoddgooolagloogehp)
+- [Client Audit](https://chromewebstore.google.com/detail/mikhlimleclkdgpnniphciiofbfmphna)
 - [Cypress Accessibility Checker](https://www.npmjs.com/package/cypress-accessibility-checker)
 - [Enabler](https://github.com/musienkoyuriy/enabler)
 - [Firefox add-on: IBM Equal Access Accessibility Checker](https://addons.mozilla.org/en-US/firefox/addon/accessibility-checker/)
