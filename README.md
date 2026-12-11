@@ -574,6 +574,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Enabler](https://github.com/musienkoyuriy/enabler)
 - [Firefox add-on: IBM Equal Access Accessibility Checker](https://addons.mozilla.org/en-US/firefox/addon/accessibility-checker/)
 - [GetWCAG](https://getwcag.com/)
+- [GetYouTubeTranscript](https://getyoutubetranscript.com/)
 - [Guia WCAG](https://guia-wcag.com/)
 - [Guidepup](https://github.com/guidepup/guidepup)
 - [Headings Map](https://addons.mozilla.org/en-US/firefox/addon/headingsmap/)
