@@ -563,6 +563,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Accessibility DevKit](https://github.com/lukeslp/accessibility-devkit)
 - [Accessibility DevKit LLM](https://github.com/lukeslp/accessibility-devkit-llm)
 - [Accessibility Tools for Designers](https://accessibility.tools/)
+- [Speech Notes](https://speechnotes.org/speech-to-text) - Free browser-based AI speech-to-text dictation and accessible voice notes utility.
 - [Appt](https://appt.org/en)
 - [ARIA DevTools](https://chrome.google.com/webstore/detail/aria-devtools/dneemiigcbbgbdjlcdjjnianlikimpck)
 - [aslint.org](https://www.aslint.org/)
