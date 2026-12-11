@@ -649,6 +649,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [AMA Web](https://amaweb.unifesp.br/)
 - [ExcellentWebCheck](https://excellentwebcheck.com/website-accessibility-checker)
 - [Google Lighthouse](https://developers.google.com/web/tools/lighthouse/)
+- [Inkluso](https://inkluso.eu/en/)
 - [PageGuard](https://pageguard.qiudeqiu.workers.dev)
 - [RGAA Checker](https://rgaa-checker.com)
 - [Sim Daltonism](https://michelf.ca/projects/sim-daltonism/)
