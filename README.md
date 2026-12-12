@@ -581,6 +581,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Lecteur PDF accessible (RGAA Checker)](https://rgaa-checker.com/outils/lecteur-pdf-accessible)
 - [RatedWithAI](https://ratedwithai.com/)
 - [Readapt](https://www.contentsquare-foundation.org/readapt/)
+- [RGAA Audit](https://github.com/Stan69000/rgaa-audit)
 - [RGAA Checker Companion](https://chromewebstore.google.com/detail/ignlacbeeoohadiojeajmnnghbpokllj)
 - [This is WCAG](https://thisiswcag.com/)
 - [Semantic A11Y](https://www.npmjs.com/package/semantica11y)
@@ -660,6 +661,7 @@ This is a list, in no particular order, of people to follow who contribute great
 
 - [Accessibility New Window Warnings](https://wordpress.org/plugins/accessibility-new-window-warnings/)
 - [ArchiveWP](https://equalizedigital.com/archivewp/)
+- [astro-a11y](https://github.com/Stan69000/astro-a11y)
 - [Ember A11y Testing](https://github.com/ember-a11y/ember-a11y-testing)
 - [eslint-plugin-jsx-a11y](https://www.npmjs.com/package/eslint-plugin-jsx-a11y)
 - [eslint-plugin-vue-a11y](https://github.com/maranran/eslint-plugin-vue-a11y)
