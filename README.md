@@ -659,6 +659,7 @@ This is a list, in no particular order, of people to follow who contribute great
 ### Plugins for frameworks and CMS
 
 - [Accessibility New Window Warnings](https://wordpress.org/plugins/accessibility-new-window-warnings/)
+-  [AccessProof for WooCommerce](https://github.com/omnilertlab/accessproof-woo) - Free open-source plugin auditing WooCommerce catalog alt text, accessibility-statement presence and checkout label basics in wp-admin, with prioritised fixes and merchant-approved alt drafts. Technical baseline evidence, not legal advice.
 - [ArchiveWP](https://equalizedigital.com/archivewp/)
 - [Ember A11y Testing](https://github.com/ember-a11y/ember-a11y-testing)
 - [eslint-plugin-jsx-a11y](https://www.npmjs.com/package/eslint-plugin-jsx-a11y)
