@@ -595,6 +595,7 @@ This is a list, in no particular order, of people to follow who contribute great
 ### Assistive Technologies
 
 - [Awesome Assistive Technology](https://github.com/openassistive/awesome-assistivetech)
+- [Lightweight-SRT](https://github.com/gfddmw/Lightweight-SRT) - 100% offline Android Chinese Sign Language recognition & translation app (MediaPipe Holistic + ONNX INT8 + local T5, MIT).
 
 #### Screen Readers
 
