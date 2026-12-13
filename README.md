@@ -636,6 +636,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Accessible Colors](https://accessible-colors.com/)
 - [Calculateur de Contraste (RGAA Checker)](https://rgaa-checker.com/outils/calculateur-contraste)
 - [Color Contrast Checker](https://coolors.co/contrast-checker/112a46-acc8e5)
+- [ColorQueue Contrast Checker](https://colorqueue.com/contrast-checker) — Free dual WCAG 2.1 & APCA contrast checker with 1-click OKLCH Auto-Fix
 - [Colour Contrast Analyser](https://www.paciellogroup.com/resources/contrastanalyser/)
 - [Color Oracle](http://colororacle.org/)
 - [Simulateur de Daltonisme (RGAA Checker)](https://rgaa-checker.com/outils/simulateur-daltonisme)
