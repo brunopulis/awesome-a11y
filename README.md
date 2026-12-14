@@ -641,6 +641,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Simulateur de Daltonisme (RGAA Checker)](https://rgaa-checker.com/outils/simulateur-daltonisme)
 - [Tanaguru Contrast Finder](http://contrast-finder.tanaguru.com/?lang=en)
 - [Smart Color Contrast Assistant](https://www.thecolorcontrastchecker.com) Also available as a [Figma plugin](https://www.figma.com/community/plugin/1548100074928472068)
+- [theme-engine](https://github.com/gmvdotdev/theme-engine) - Zero-dependency universal ESM OKLab/OKLCH perceptual color ramp generator and WCAG AA/AAA contrast auto-repair resolver for CSS custom property design systems (MIT).
 - [Who Can use](https://whocanuse.com/)
 
 ### Validators
