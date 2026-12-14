@@ -538,6 +538,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Not so Super Mario](https://www.youtube.com/watch?v=DvaPRlZtfyc)
 - [Open Color](https://yeun.github.io/open-color)
 - [Open Source Accessibility Resources](https://accessibility.civicactions.com/)
+- [QuorumProof 50-State ADA Title II Readiness Index](https://quorumproof.com/state-ada-index-2027/) - Public open-JSON accessibility and security benchmark across 102 official state web portals in all 50 US states and DC (EN)
 - [Reasonable Colors](https://reasonable.work/colors/)
 - [Stories of Web Users](https://www.w3.org/WAI/people-use-web/user-stories/)
 - [Skip Links](https://github.com/Muhnad/skip-links)
