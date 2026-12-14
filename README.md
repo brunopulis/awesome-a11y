@@ -93,7 +93,7 @@ _Specification about accessibility_
 - [Orange Mobile Accessibility Guidelines for Android and iOS](https://a11y-guidelines.orange.com/en/mobile/)
 - [Orange Mobile Accessibility Guidelines for Android and iOS](https://a11y-guidelines.orange.com/fr/mobile/)
 - [Shift Left with Accessibility Checklist](https://equalizedigital.com/shift-left-with-accessibility-checklist/)
-- [Test tap targets on a narrow toolbar](https://github.com/fainir/most-capable-agent-system-prompt/blob/main/examples/plainer-toolbar-hit-test.md) - A standalone HTML exercise for checking which toolbar button receives a touch at its center.
+- [Test tap targets on a narrow toolbar](https://github.com/fainir/most-capable-agent-system-prompt/blob/main/examples/plainer-toolbar-hit-test.md)
 - [Tuts+ Web Accessibility learning guide for Wordpress](http://code.tutsplus.com/series/accessibility--cms-799)
 - [Understanding WCAG 2.0](https://www.w3.org/TR/UNDERSTANDING-WCAG20/)
 - [Web Accesible](http://webaccesible.xyz/)
