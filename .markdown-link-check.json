@@ -1,0 +1,15 @@
+{
+  "ignorePatterns": [
+    {
+      "pattern": "^https?://(www\\.)?(twitter|x)\\.com/"
+    },
+    {
+      "pattern": "^https?://(www\\.)?linkedin\\.com/"
+    }
+  ],
+  "aliveStatusCodes": [200, 202, 206, 301, 302, 403, 429],
+  "retryOn429": true,
+  "retryCount": 3,
+  "fallbackRetryDelay": "5s",
+  "timeout": "20s"
+}

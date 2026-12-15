@@ -4,7 +4,7 @@
 - When you create a new section, add an item in the summary.
 - Add a `description`.
 - Add a `title` to the Table of Contents (see [README.md](https://github.com/brunopulis/awesome-a11y/blob/master/README.md)).
-- Add a subsection using a third level header
+- Add a section using a second level header
 - Put the new items in alphabetical order
 - Search previous issues before making a new one, avoid duplicates.
 - Check your spelling and grammar.
