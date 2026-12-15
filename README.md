@@ -589,6 +589,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Tactual](https://github.com/tactual-dev/tactual)
 - [Transcription Vidéo (RGAA Checker)](https://rgaa-checker.com/outils/transcription-video)
 - [Virtual Screen Reader](https://github.com/guidepup/virtual-screen-reader)
+- [WCAG Rectangular Target Spacing Check](https://kit.chcbz.net/tools/wcag-rectangular-target-spacing-check/)
 - [Web Accessibility Toolbar (WAT)](https://www.dhs.gov/archive/publication/web-accessibility-toolbar)
 - [AltTextLab](https://www.alttextlab.com/)
 
