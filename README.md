@@ -589,6 +589,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Tactual](https://github.com/tactual-dev/tactual)
 - [Transcription Vidéo (RGAA Checker)](https://rgaa-checker.com/outils/transcription-video)
 - [Virtual Screen Reader](https://github.com/guidepup/virtual-screen-reader)
+- [WCAG 2.2 & EU EAA Accessibility Audit Kit](https://github.com/ijuaner/wcag-eaa-accessibility-audit-kit) - Zero-dependency Node.js and Python CLI for WCAG 2.2 contrast remediation, axe-core to EN 301 549 / Jira CSV mapping, and EU EAA checklists (MIT).
 - [Web Accessibility Toolbar (WAT)](https://www.dhs.gov/archive/publication/web-accessibility-toolbar)
 - [AltTextLab](https://www.alttextlab.com/)
 
