@@ -588,6 +588,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Stylelint a11y](https://github.com/YozhikM/stylelint-a11y)
 - [Tactual](https://github.com/tactual-dev/tactual)
 - [Transcription Vidéo (RGAA Checker)](https://rgaa-checker.com/outils/transcription-video)
+- [verapdf-ada-ci](https://github.com/validpdfua/verapdf-ada-ci)
 - [Virtual Screen Reader](https://github.com/guidepup/virtual-screen-reader)
 - [Web Accessibility Toolbar (WAT)](https://www.dhs.gov/archive/publication/web-accessibility-toolbar)
 - [AltTextLab](https://www.alttextlab.com/)
