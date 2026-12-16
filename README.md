@@ -647,6 +647,7 @@ This is a list, in no particular order, of people to follow who contribute great
 
 - [Access Monitor](http://accessmonitor.acessibilidade.gov.pt/)
 - [AMA Web](https://amaweb.unifesp.br/)
+- [design-guard](https://github.com/madhav669/design-guard) - Open-source AST linter, LSP, and MCP server checking `img` alt attributes, non-semantic clickable elements (`a11y/no-clickable-div`), form labels, and React Native, SwiftUI, and Jetpack Compose accessibility labels.
 - [ExcellentWebCheck](https://excellentwebcheck.com/website-accessibility-checker)
 - [Google Lighthouse](https://developers.google.com/web/tools/lighthouse/)
 - [PageGuard](https://pageguard.qiudeqiu.workers.dev)
