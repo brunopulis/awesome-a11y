@@ -557,6 +557,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [A11y Starter Kit](https://github.com/thefrontkit/a11y-starter-kit-code)
 - [AccessibilityJS](https://github.com/github/accessibilityjs)
 - [AccessLint](https://www.accesslint.com/)
+- [AccessProof — Local WCAG 2.2 AA & EU EAA Chrome Auditor](https://chromewebstore.google.com/detail/oldlknepcjfpgdcncgkldpnkiahfeinc)
 - [Accessibility Checker](https://www.npmjs.com/package/accessibility-checker)
 - [Accessibility Checker — ADA & WCAG Scanner](https://chromewebstore.google.com/detail/kpodpjenpjodkoihfjibmdaoppeicklk)
 - [Accessibility Developer Tools](https://github.com/GoogleChrome/accessibility-developer-tools)
