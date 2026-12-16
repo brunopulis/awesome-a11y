@@ -90,6 +90,7 @@ _Specification about accessibility_
 - [How To Meet WCAG Quick Reference](https://www.w3.org/WAI/WCAG21/quickref/)
 - [Introduction to Web Accessibility](https://www.udacity.com/course/web-accessibility--ud891)
 - [Manual Accessibility Testing: How You Can Check Website Accessibility](https://equalizedigital.com/accessibility-checker/documentation/)
+- [Mobile App Accessibility Checklist](https://shahidhussain.dev/blog/mobile-app-accessibility-checklist/)
 - [Orange Mobile Accessibility Guidelines for Android and iOS](https://a11y-guidelines.orange.com/en/mobile/)
 - [Orange Mobile Accessibility Guidelines for Android and iOS](https://a11y-guidelines.orange.com/fr/mobile/)
 - [Shift Left with Accessibility Checklist](https://equalizedigital.com/shift-left-with-accessibility-checklist/)
