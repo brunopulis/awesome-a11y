@@ -84,6 +84,7 @@ _Specification about accessibility_
 - [ACT-Rules Community](https://act-rules.github.io/rules/)
 - [APG Gherkin](https://github.com/AFixt/apg-gherkin)
 - [Awesome A11y Vue](https://github.com/vue-a11y/awesome-a11y-vue)
+- [Awesome Web Accessibility](https://github.com/Ralpberry-Labs/awesome-web-accessibility)
 - [Easy Checks - A First Review of Web Accessibility](http://www.w3.org/WAI/eval/preliminary.html)
 - [eMAG - Modelo de Acessibilidade em Governo Eletrônico](http://emag.governoeletronico.gov.br/)
 - [Horcel - Guia de Recomendações de Design Inclusivo para pessoas com TDAH, dislexia, discalculia e disortografia](https://horcel.wiki.br/)
