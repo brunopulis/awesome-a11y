@@ -571,6 +571,8 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Checka11y.css](https://checka11y.jackdomleo.dev)
 - [Chrome extension: IBM Equal Access Accessibility Checker](https://chrome.google.com/webstore/detail/ibm-equal-access-accessib/lkcagbfjnkomcinoddgooolagloogehp)
 - [Cypress Accessibility Checker](https://www.npmjs.com/package/cypress-accessibility-checker)
+- [EAA WCAG 2.2 Anti-Overlay Source Linter](https://github.com/xiaomo945/eaa-wcag-source-linter) - Real-time IDE accessibility linter for HTML, JSX, TSX, Vue, Svelte, and CSS.
+- [Edge Storefront WCAG & Orphan ScriptTag Auditor](https://github.com/xiaomo945/edge-storefront-wcag-scripttag-auditor) - Zero-upload Microsoft Edge MV3 add-on for DOM WCAG 2.2 and script-bloat audits.
 - [Enabler](https://github.com/musienkoyuriy/enabler)
 - [Firefox add-on: IBM Equal Access Accessibility Checker](https://addons.mozilla.org/en-US/firefox/addon/accessibility-checker/)
 - [GetWCAG](https://getwcag.com/)
