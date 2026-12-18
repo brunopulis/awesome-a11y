@@ -75,6 +75,7 @@ _Specification about accessibility_
 
 - [Accessibility Cheatsheet](https://moritzgiessmann.de/accessibility-cheatsheet/)
 - [Accessibility Code Examples](https://github.com/appt-org/accessibility-code-examples)
+- [Accessibility Evidence Checklist](https://accessibility-evidence.netlify.app/) - Free checklist for recording accessibility checks, findings, fixes and retests for online stores.
 - [Accessibility Guidelines](http://accessibility.voxmedia.com/)
 - [Accessibility Guideline used at BBC](https://github.com/bbc/bbc-a11y/blob/master/guides/coverage.md)
 - [Acessibilidade for Devs](https://github.com/acessibilidade-for-devs/acessibilidade-for-devs.github.io)
