@@ -650,6 +650,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [ExcellentWebCheck](https://excellentwebcheck.com/website-accessibility-checker)
 - [Google Lighthouse](https://developers.google.com/web/tools/lighthouse/)
 - [PageGuard](https://pageguard.qiudeqiu.workers.dev)
+- [PDF/UA Browser Checker](https://github.com/PastLiiight/pdf-ua-browser-checker) - Zero-upload MIT client-side browser pre-checker for PDF/UA, WCAG, and ADA Title II document accessibility.
 - [RGAA Checker](https://rgaa-checker.com)
 - [Sim Daltonism](https://michelf.ca/projects/sim-daltonism/)
 - [levelaccess](https://www.levelaccess.com/solutions/accessibility-audit-and-testing/)
