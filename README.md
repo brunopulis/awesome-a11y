@@ -532,6 +532,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Ebay's accessibility patterns for the web](https://ebay.gitbooks.io/mindpatterns/content/)
 - [Ember A11y](https://github.com/ember-a11y/ember-a11y)
 - [Ember A11y Landmarks](https://github.com/ember-a11y/ember-a11y-landmarks)
+- [EPUB EAA Accessibility Samples](https://github.com/yanjiao2081/epub-eaa-accessibility-samples)
 - [Léonie Watson Blog](http://tink.uk/)
 - [Middleman Aria_Current](https://github.com/thoughtbot/middleman-aria_current)
 - [Mozilla developer network's accessibility section](https://developer.mozilla.org/en-US/docs/Web/Accessibility)
