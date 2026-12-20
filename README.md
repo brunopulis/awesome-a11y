@@ -655,6 +655,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [levelaccess](https://www.levelaccess.com/solutions/accessibility-audit-and-testing/)
 - [tota11y - Accessibility Visualization Toolkit](https://github.com/Khan/tota11y)
 - [WAVE](http://wave.webaim.org/)
+- [rgaa·test](https://rgaa-test.fr/)
 
 ### Plugins for frameworks and CMS
 
