@@ -579,6 +579,8 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Headings Map](https://addons.mozilla.org/en-US/firefox/addon/headingsmap/)
 - [HTML5 Accessibility](http://www.html5accessibility.com/)
 - [Lecteur PDF accessible (RGAA Checker)](https://rgaa-checker.com/outils/lecteur-pdf-accessible)
+- [ParityPDF](https://paritypdf.com/) - Zero-upload, browser-side bulk PDF/UA-1 (ISO 14289-1) & WCAG 2.1 AA structural auditor, reading-order previewer, and safe incremental metadata Quick-Fix (free tier available).
+- [PDF Accessibility Fixtures](https://github.com/paritypdf/pdf-accessibility-fixtures) - MIT corpus of 15 reproducible synthetic PDFs for testing PDF/UA-1, WCAG 2.1 AA, and safe-skip edge cases (signed, encrypted, XFA), verified by CI.
 - [RatedWithAI](https://ratedwithai.com/)
 - [Readapt](https://www.contentsquare-foundation.org/readapt/)
 - [RGAA Checker Companion](https://chromewebstore.google.com/detail/ignlacbeeoohadiojeajmnnghbpokllj)
