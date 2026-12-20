@@ -618,6 +618,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Talon](https://talonvoice.com)
 - [TypeWhisper](https://www.typewhisper.com)
 - [Voice Attack](https://voiceattack.com)
+- [Wilco](https://github.com/StopBanning/wilco) - macOS
 
 ### Bookmarklets
 
