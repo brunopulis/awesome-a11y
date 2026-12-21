@@ -579,6 +579,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Headings Map](https://addons.mozilla.org/en-US/firefox/addon/headingsmap/)
 - [HTML5 Accessibility](http://www.html5accessibility.com/)
 - [Lecteur PDF accessible (RGAA Checker)](https://rgaa-checker.com/outils/lecteur-pdf-accessible)
+- [Narrata](https://kernel-hunter.github.io/narrata/)
 - [RatedWithAI](https://ratedwithai.com/)
 - [Readapt](https://www.contentsquare-foundation.org/readapt/)
 - [RGAA Checker Companion](https://chromewebstore.google.com/detail/ignlacbeeoohadiojeajmnnghbpokllj)
