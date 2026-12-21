@@ -551,6 +551,7 @@ This is a list, in no particular order, of people to follow who contribute great
 
 ## Tools
 
+- [A11yAudit](https://a11yaudit.mayleaf.dev/) - Free live website WCAG 2.2 AA, ADA, and EU EAA accessibility auditor with an open-source CLI and remote MCP server.
 - [A11Y.css](https://github.com/ffoodd/a11y.css)
 - [A11yWatch](https://github.com/a11ywatch/a11ywatch)
 - [a11y-checker](https://github.com/Muhnad/a11y-checker)
