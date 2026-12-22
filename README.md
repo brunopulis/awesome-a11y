@@ -647,6 +647,7 @@ This is a list, in no particular order, of people to follow who contribute great
 
 - [Access Monitor](http://accessmonitor.acessibilidade.gov.pt/)
 - [AMA Web](https://amaweb.unifesp.br/)
+- [EAAPulse CLI](https://github.com/karimdjermoun-svg/eaapulse-cli) - MIT-licensed CLI, GitHub Action, and MCP server for automated WCAG 2.2 AA and EU Accessibility Act (EAA) pre-audits.
 - [ExcellentWebCheck](https://excellentwebcheck.com/website-accessibility-checker)
 - [Google Lighthouse](https://developers.google.com/web/tools/lighthouse/)
 - [PageGuard](https://pageguard.qiudeqiu.workers.dev)
