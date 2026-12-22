@@ -618,6 +618,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Talon](https://talonvoice.com)
 - [TypeWhisper](https://www.typewhisper.com)
 - [Voice Attack](https://voiceattack.com)
+- [VoxtMini](https://actnow.dev/voxtmini) - Free, open-source offline voice dictation app for macOS running locally on Apple Silicon.
 
 ### Bookmarklets
 
