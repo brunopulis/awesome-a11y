@@ -500,6 +500,7 @@ This is a list, in no particular order, of people to follow who contribute great
 
 - [Americans with Disabilities Act (ADA)](https://www.ada.gov/)
 - [Barrierefreie-Informationstechnik-Verordnung (BITV)](https://www.gesetze-im-internet.de/bitv_2_0/BJNR184300011.html)
+- [Barrierefreiheitsstärkungsgesetz (BFSG)](https://www.gesetze-im-internet.de/bfsg/)
 - [European Accessibility Act](https://www.a11y-act.eu/)
 - [Laws worldwide](https://framacarte.org/fr/map/global-accessibility-laws_33141#3/27.14/16.00)
 - [Lei Brasileira de Inclusão](http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm)
@@ -660,6 +661,7 @@ This is a list, in no particular order, of people to follow who contribute great
 
 - [Accessibility New Window Warnings](https://wordpress.org/plugins/accessibility-new-window-warnings/)
 - [ArchiveWP](https://equalizedigital.com/archivewp/)
+- [BFSG-Radar – Barrierefreiheitserklärung verlinken](https://wordpress.org/plugins/bfsg-radar-erklaerung-verlinken/)
 - [Ember A11y Testing](https://github.com/ember-a11y/ember-a11y-testing)
 - [eslint-plugin-jsx-a11y](https://www.npmjs.com/package/eslint-plugin-jsx-a11y)
 - [eslint-plugin-vue-a11y](https://github.com/maranran/eslint-plugin-vue-a11y)
