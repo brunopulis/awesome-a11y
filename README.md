@@ -638,7 +638,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Color Contrast Checker](https://coolors.co/contrast-checker/112a46-acc8e5)
 - [Colour Contrast Analyser](https://www.paciellogroup.com/resources/contrastanalyser/)
 - [Color Oracle](http://colororacle.org/)
-- [DESIGN.md & WCAG 2.2 Focus Builder](https://sheydin.com/tools/design-md) - Free client-side WCAG 2.2 AA contrast, non-text border (1.4.11), and dual-surface focus appearance (2.4.13) checker with OKLCH auto-fix and CSS/token export.
+- [DESIGN.md & WCAG 2.2 Focus Builder](https://sheydin.com/tools/design-md) - Free client-side WCAG 2.2 AA contrast (1.4.3), non-text border & dual-surface focus ring contrast (1.4.11), and Level AAA Focus Appearance perimeter (2.4.13) checker with OKLCH auto-fix and CSS/token export.
 - [Simulateur de Daltonisme (RGAA Checker)](https://rgaa-checker.com/outils/simulateur-daltonisme)
 - [Tanaguru Contrast Finder](http://contrast-finder.tanaguru.com/?lang=en)
 - [Smart Color Contrast Assistant](https://www.thecolorcontrastchecker.com) Also available as a [Figma plugin](https://www.figma.com/community/plugin/1548100074928472068)
