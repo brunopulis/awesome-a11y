@@ -641,6 +641,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Simulateur de Daltonisme (RGAA Checker)](https://rgaa-checker.com/outils/simulateur-daltonisme)
 - [Tanaguru Contrast Finder](http://contrast-finder.tanaguru.com/?lang=en)
 - [Smart Color Contrast Assistant](https://www.thecolorcontrastchecker.com) Also available as a [Figma plugin](https://www.figma.com/community/plugin/1548100074928472068)
+- [vscode-theme-audit](https://github.com/mickaellherminez/vscode-theme-audit) - Open-source CLI and GitHub Action for measuring color contrast and simulating color vision deficiencies in Visual Studio Code themes.
 - [Who Can use](https://whocanuse.com/)
 
 ### Validators
