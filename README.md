@@ -654,6 +654,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Sim Daltonism](https://michelf.ca/projects/sim-daltonism/)
 - [levelaccess](https://www.levelaccess.com/solutions/accessibility-audit-and-testing/)
 - [tota11y - Accessibility Visualization Toolkit](https://github.com/Khan/tota11y)
+- [VeriACR](https://veriacr.com) - Browser-local VPAT 2.5Rev & GSA OpenACR procurement red-flag linter, Playwright axe-core WCAG 2.2 mapper, and multi-edition exporter (no overlays, zero file upload).
 - [WAVE](http://wave.webaim.org/)
 
 ### Plugins for frameworks and CMS
