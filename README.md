@@ -655,6 +655,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [levelaccess](https://www.levelaccess.com/solutions/accessibility-audit-and-testing/)
 - [tota11y - Accessibility Visualization Toolkit](https://github.com/Khan/tota11y)
 - [WAVE](http://wave.webaim.org/)
+- [WebVyze](https://webvyze.com/) - Site audits with a list of what a person still needs to review by hand. Paid product with a free plan.
 
 ### Plugins for frameworks and CMS
 
