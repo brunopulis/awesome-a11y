@@ -584,6 +584,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [RGAA Checker Companion](https://chromewebstore.google.com/detail/ignlacbeeoohadiojeajmnnghbpokllj)
 - [This is WCAG](https://thisiswcag.com/)
 - [Semantic A11Y](https://www.npmjs.com/package/semantica11y)
+- [SightGuard](https://github.com/kentsmallt/sightguard-visionpsy) - Open-source Python tool that audits UI screenshots for WCAG 2.1 contrast (AA/AAA), clipped layout and blank regions, and compares visual regressions.
 - [Site Unseen](https://chrome.google.com/webstore/detail/site-unseen/aflfgnngnnhdoffmmpmakkdflfedldlh?hl=en)
 - [Stylelint a11y](https://github.com/YozhikM/stylelint-a11y)
 - [Tactual](https://github.com/tactual-dev/tactual)
