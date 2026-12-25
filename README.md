@@ -568,6 +568,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [aslint.org](https://www.aslint.org/)
 - [aXe Core](https://www.npmjs.com/package/axe-core)
 - [BA II Plus Accessible Calculator](https://github.com/shankar1593/accessible_tools)
+- [BFSG & WCAG 2.2 AA Live Guard (JetBrains)](https://github.com/Liebreich-Software/bfsg-jetbrains-lite) - Free, MIT-licensed 100% local zero-egress WCAG 2.2 AA, EN 301 549, and German BFSG accessibility static-analysis plugin for JetBrains IDEs (16 rules, contrast solver, pre-commit gate).
 - [Checka11y.css](https://checka11y.jackdomleo.dev)
 - [Chrome extension: IBM Equal Access Accessibility Checker](https://chrome.google.com/webstore/detail/ibm-equal-access-accessib/lkcagbfjnkomcinoddgooolagloogehp)
 - [Cypress Accessibility Checker](https://www.npmjs.com/package/cypress-accessibility-checker)
