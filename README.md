@@ -651,8 +651,8 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Google Lighthouse](https://developers.google.com/web/tools/lighthouse/)
 - [PageGuard](https://pageguard.qiudeqiu.workers.dev)
 - [RGAA Checker](https://rgaa-checker.com)
-- [Sim Daltonism](https://michelf.ca/projects/sim-daltonism/)
 - [SignalForge WCAG 2.2 Accessibility Checker](https://signalforgeapps.com/tools/accessibility-checker/) - Free first-pass WCAG 2.2 Level A/AA accessibility validator with a 0-100 score, WCAG criteria mapping, selectors, and remediation guidance.
+- [Sim Daltonism](https://michelf.ca/projects/sim-daltonism/)
 - [levelaccess](https://www.levelaccess.com/solutions/accessibility-audit-and-testing/)
 - [tota11y - Accessibility Visualization Toolkit](https://github.com/Khan/tota11y)
 - [WAVE](http://wave.webaim.org/)
