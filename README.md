@@ -583,6 +583,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Readapt](https://www.contentsquare-foundation.org/readapt/)
 - [RGAA Checker Companion](https://chromewebstore.google.com/detail/ignlacbeeoohadiojeajmnnghbpokllj)
 - [This is WCAG](https://thisiswcag.com/)
+- [Scandiary CLI](https://github.com/Yedigarli/scandiary-cli)
 - [Semantic A11Y](https://www.npmjs.com/package/semantica11y)
 - [Site Unseen](https://chrome.google.com/webstore/detail/site-unseen/aflfgnngnnhdoffmmpmakkdflfedldlh?hl=en)
 - [Stylelint a11y](https://github.com/YozhikM/stylelint-a11y)
