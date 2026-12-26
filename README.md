@@ -664,6 +664,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [eslint-plugin-jsx-a11y](https://www.npmjs.com/package/eslint-plugin-jsx-a11y)
 - [eslint-plugin-vue-a11y](https://github.com/maranran/eslint-plugin-vue-a11y)
 - [Equalize Digital Accessibility Checker](https://equalizedigital.com/accessibility-checker)
+- [Hypra](https://hypralang.dev/)
 - [React A11y](https://github.com/reactjs/react-a11y)
 - [ReCalibri](https://github.com/lukeslp/recalibri)
 - [pa11y](http://www.pa11y.org/)
