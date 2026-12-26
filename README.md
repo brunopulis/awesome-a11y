@@ -646,6 +646,7 @@ This is a list, in no particular order, of people to follow who contribute great
 ### Validators
 
 - [Access Monitor](http://accessmonitor.acessibilidade.gov.pt/)
+- [AccessTrace Forge V3 Enterprise](https://mb-global-marketplace-commercial.pages.dev/) - Deterministic Windows x64 accessibility evaluation suite for WCAG 2.1/2.2, EN 301 549, and PDF workflows with SHA-256 evidence packs.
 - [AMA Web](https://amaweb.unifesp.br/)
 - [ExcellentWebCheck](https://excellentwebcheck.com/website-accessibility-checker)
 - [Google Lighthouse](https://developers.google.com/web/tools/lighthouse/)
