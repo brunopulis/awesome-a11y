@@ -595,6 +595,7 @@ This is a list, in no particular order, of people to follow who contribute great
 ### Assistive Technologies
 
 - [Awesome Assistive Technology](https://github.com/openassistive/awesome-assistivetech)
+- [KanaPanel](https://kanapanel.com/) - Japanese comic reader for people with low vision. Shows one panel at a time with the words below in large, high-contrast text. [Open source](https://github.com/elgansayer/KanaPanel).
 
 #### Screen Readers
 
