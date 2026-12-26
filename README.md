@@ -571,6 +571,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Checka11y.css](https://checka11y.jackdomleo.dev)
 - [Chrome extension: IBM Equal Access Accessibility Checker](https://chrome.google.com/webstore/detail/ibm-equal-access-accessib/lkcagbfjnkomcinoddgooolagloogehp)
 - [Cypress Accessibility Checker](https://www.npmjs.com/package/cypress-accessibility-checker)
+- [EU Compliance X-Ray](https://github.com/Liebreich-Software/eu-compliance-xray-extension) - MIT-licensed zero-egress Chrome/Edge/Firefox MV3 extension for local WCAG 2.2 AA, EN 301 549, German BFSG (EAA), and GDPR checks. (EN)
 - [Enabler](https://github.com/musienkoyuriy/enabler)
 - [Firefox add-on: IBM Equal Access Accessibility Checker](https://addons.mozilla.org/en-US/firefox/addon/accessibility-checker/)
 - [GetWCAG](https://getwcag.com/)
