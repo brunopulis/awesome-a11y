@@ -613,6 +613,7 @@ This is a list, in no particular order, of people to follow who contribute great
 
 #### Voice Control
 
+- [Heffy](https://heffy.dev)
 - [Numen](https://numenvoice.org)
 - [Plainsay](https://plainsay.app)
 - [Talon](https://talonvoice.com)
