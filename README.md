@@ -595,6 +595,7 @@ This is a list, in no particular order, of people to follow who contribute great
 ### Assistive Technologies
 
 - [Awesome Assistive Technology](https://github.com/openassistive/awesome-assistivetech)
+- [Clickless](https://github.com/smresponsibilities/clickless) - Open-source keyboard-driven desktop pointer control using on-screen target grids and directional movement, for people who can use a keyboard but not a physical mouse (Windows, with experimental macOS/Linux support). (EN)
 
 #### Screen Readers
 
