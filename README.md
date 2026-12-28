@@ -646,6 +646,7 @@ This is a list, in no particular order, of people to follow who contribute great
 ### Validators
 
 - [Access Monitor](http://accessmonitor.acessibilidade.gov.pt/)
+- [AccessTag Local ADA PDF & WCAG 2.2 Auditor](https://github.com/NeuramanceHQ/chrome-accesstag-auditor) - Zero-dependency Chrome MV3 extension for 100% local WCAG 2.2 AA page auditing and ISO 14289-1 (PDF/UA) PDF inspection powered by a 0-import Wasm64 kernel.
 - [AMA Web](https://amaweb.unifesp.br/)
 - [ExcellentWebCheck](https://excellentwebcheck.com/website-accessibility-checker)
 - [Google Lighthouse](https://developers.google.com/web/tools/lighthouse/)
