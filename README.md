@@ -548,6 +548,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [WCAG 2.1 Map poster](https://intopia.digital/articles/intopia-launches-wcag-2-1-map/)
 - [Web Accessibility Handbook](https://www.ogcio.gov.hk/en/our_work/community/web_mobileapp_accessibility/promulgating_resources/handbook/)
 - [Web Accessiblity Test Cases](https://github.com/narayananpalani/webAccessibilityTestCases)
+- [Website Language Statistics 2026](https://www.stackscan.com/blog/website-language-statistics)
 
 ## Tools
 
