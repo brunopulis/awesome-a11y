@@ -646,6 +646,7 @@ This is a list, in no particular order, of people to follow who contribute great
 ### Validators
 
 - [Access Monitor](http://accessmonitor.acessibilidade.gov.pt/)
+- [AdGrantOps Section 504 WCAG Nonprofit Checker](https://adgrantops.com/tools/section-504-wcag-nonprofit-checker)
 - [AMA Web](https://amaweb.unifesp.br/)
 - [ExcellentWebCheck](https://excellentwebcheck.com/website-accessibility-checker)
 - [Google Lighthouse](https://developers.google.com/web/tools/lighthouse/)
