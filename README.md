@@ -641,6 +641,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Simulateur de Daltonisme (RGAA Checker)](https://rgaa-checker.com/outils/simulateur-daltonisme)
 - [Tanaguru Contrast Finder](http://contrast-finder.tanaguru.com/?lang=en)
 - [Smart Color Contrast Assistant](https://www.thecolorcontrastchecker.com) Also available as a [Figma plugin](https://www.figma.com/community/plugin/1548100074928472068)
+- [WCAG 2.2 Contrast Checker](https://www.devabhi.site/color-contrast-checker) - Open source ([code](https://github.com/DevAbhishek11/wcag-contrast-checker)). Ratio, AA/AAA and non-text (1.4.11) results, and the nearest passing colour.
 - [Who Can use](https://whocanuse.com/)
 
 ### Validators
