@@ -587,6 +587,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Site Unseen](https://chrome.google.com/webstore/detail/site-unseen/aflfgnngnnhdoffmmpmakkdflfedldlh?hl=en)
 - [Stylelint a11y](https://github.com/YozhikM/stylelint-a11y)
 - [Tactual](https://github.com/tactual-dev/tactual)
+- [TapLint](https://github.com/Piedmont-Ridge-Labs/TapLint)
 - [Transcription Vidéo (RGAA Checker)](https://rgaa-checker.com/outils/transcription-video)
 - [Virtual Screen Reader](https://github.com/guidepup/virtual-screen-reader)
 - [Web Accessibility Toolbar (WAT)](https://www.dhs.gov/archive/publication/web-accessibility-toolbar)
