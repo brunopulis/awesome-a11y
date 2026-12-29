@@ -639,6 +639,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Colour Contrast Analyser](https://www.paciellogroup.com/resources/contrastanalyser/)
 - [Color Oracle](http://colororacle.org/)
 - [Simulateur de Daltonisme (RGAA Checker)](https://rgaa-checker.com/outils/simulateur-daltonisme)
+- [StyleLens](https://stylelens.windseed.app) - Browser extension to inspect CSS and real-time WCAG AA/AAA contrast ratios on hover, plus export contrast audit reports in CSV/Markdown ([GitHub](https://github.com/WooodHead/stylelens)).
 - [Tanaguru Contrast Finder](http://contrast-finder.tanaguru.com/?lang=en)
 - [Smart Color Contrast Assistant](https://www.thecolorcontrastchecker.com) Also available as a [Figma plugin](https://www.figma.com/community/plugin/1548100074928472068)
 - [Who Can use](https://whocanuse.com/)
