@@ -650,6 +650,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [ExcellentWebCheck](https://excellentwebcheck.com/website-accessibility-checker)
 - [Google Lighthouse](https://developers.google.com/web/tools/lighthouse/)
 - [PageGuard](https://pageguard.qiudeqiu.workers.dev)
+- [pdfua-audit](https://github.com/valerlabs/pdfua-audit) - Open-source offline CLI tool to audit PDF files for ISO 14289-1 (PDF/UA-1) and WCAG 2.1 AA compliance.
 - [RGAA Checker](https://rgaa-checker.com)
 - [Sim Daltonism](https://michelf.ca/projects/sim-daltonism/)
 - [levelaccess](https://www.levelaccess.com/solutions/accessibility-audit-and-testing/)
