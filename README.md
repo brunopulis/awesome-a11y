@@ -367,6 +367,7 @@ Digital A11y maintains their own [accessibility conference list](https://www.dig
 - [WAI at W3C](https://www.w3.org/WAI/)
 - [WebAIM](https://webaim.org/)
 - [Web Axe](http://www.webaxe.org/)
+- [WebForAccess](https://webforaccess.com/)
 - [@websembarreiras](https://twitter.com/websembarreiras)
 - [WordPress Accessibility Team](https://make.wordpress.org/accessibility/)
 
