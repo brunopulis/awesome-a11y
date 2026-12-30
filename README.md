@@ -568,6 +568,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [aslint.org](https://www.aslint.org/)
 - [aXe Core](https://www.npmjs.com/package/axe-core)
 - [BA II Plus Accessible Calculator](https://github.com/shankar1593/accessible_tools)
+- [BatchUA](https://batchua.ordentools.com/) - Client-side, zero-upload bulk PDF/UA and EAA accessibility auditor (checks /StructTreeRoot, /MarkInfo, /Title, /Lang, DisplayDocTitle, headings, alt-text, tables, and safely skips /Type /Sig signed PDFs).
 - [Checka11y.css](https://checka11y.jackdomleo.dev)
 - [Chrome extension: IBM Equal Access Accessibility Checker](https://chrome.google.com/webstore/detail/ibm-equal-access-accessib/lkcagbfjnkomcinoddgooolagloogehp)
 - [Cypress Accessibility Checker](https://www.npmjs.com/package/cypress-accessibility-checker)
