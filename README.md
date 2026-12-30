@@ -95,6 +95,7 @@ _Specification about accessibility_
 - [Shift Left with Accessibility Checklist](https://equalizedigital.com/shift-left-with-accessibility-checklist/)
 - [Tuts+ Web Accessibility learning guide for Wordpress](http://code.tutsplus.com/series/accessibility--cms-799)
 - [Understanding WCAG 2.0](https://www.w3.org/TR/UNDERSTANDING-WCAG20/)
+- [VPAT 2.5 & WCAG 2.1 AA Checklist Kit](https://github.com/ww1049282751/vpat-2-5-wcag-checklist-kit) - MIT-licensed 50-criterion WCAG 2.1 Level A/AA audit templates (JSON, CSV, Markdown), procurement QA pitfalls guide, and zero-dependency Node.js validator enforcing official ITI conformance terms.
 - [Web Accesible](http://webaccesible.xyz/)
 - [Web Accessibility Tutorials](http://www.w3.org/WAI/tutorials/)
 - [UK Home Office's Do's and Don'ts](https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts)
