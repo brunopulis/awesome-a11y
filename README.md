@@ -110,6 +110,7 @@ _Specification about accessibility_
 - [Accessibility and React: Tips and Best Practices](https://www.aditus.io/talks/react-and-accessibility/)
 - [Advice for creating content that works well with screen readers](https://accessibility.blog.gov.uk/2017/02/08/advice-for-creating-content-that-works-well-with-screen-readers/)
 - [An introduction to accessibility: Part 1](https://getflywheel.com/layout/an-introduction-to-accessibility-part-1/) ([Part 2](https://getflywheel.com/layout/an-introduction-to-accessibility-part-2/))
+- [Animate a disclosure without delaying keyboard access](https://uizent.dev/docs/accessible-css-disclosure) - Test keyboard focus and reduced motion in a native HTML disclosure.
 - [Automated Accessibility Checking with aXe](https://www.sitepoint.com/automated-accessibility-checking-with-axe/)
 - [Basic screen reader commands for accessibility testing](https://www.paciellogroup.com/blog/2015/01/basic-screen-reader-commands-for-accessibility-testing/)
 - [Building the most inaccessible site possible with a perfect Lighthouse score](https://www.matuzo.at/blog/building-the-most-inaccessible-site-possible-with-a-perfect-lighthouse-score/)
