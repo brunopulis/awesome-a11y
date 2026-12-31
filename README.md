@@ -647,6 +647,7 @@ This is a list, in no particular order, of people to follow who contribute great
 
 - [Access Monitor](http://accessmonitor.acessibilidade.gov.pt/)
 - [AMA Web](https://amaweb.unifesp.br/)
+- [EU BFSG & DSGVO Compliance Check](https://github.com/applecore2002-sketch/eu-bfsg-dsgvo-check) - Zero-dependency MIT CLI & browser-local static HTML validator for WCAG 2.2 AA, EN 301 549, German BFSG, and GDPR/DSGVO leaks.
 - [ExcellentWebCheck](https://excellentwebcheck.com/website-accessibility-checker)
 - [Google Lighthouse](https://developers.google.com/web/tools/lighthouse/)
 - [PageGuard](https://pageguard.qiudeqiu.workers.dev)
