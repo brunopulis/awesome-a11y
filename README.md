@@ -87,6 +87,7 @@ _Specification about accessibility_
 - [Easy Checks - A First Review of Web Accessibility](http://www.w3.org/WAI/eval/preliminary.html)
 - [eMAG - Modelo de Acessibilidade em Governo Eletrônico](http://emag.governoeletronico.gov.br/)
 - [Horcel - Guia de Recomendações de Design Inclusivo para pessoas com TDAH, dislexia, discalculia e disortografia](https://horcel.wiki.br/)
+- [How to check if a PDF is accessible](https://accessiblecheckout.co.uk/guides/check-pdf-accessibility/) - With free tools: tags, veraPDF or PAC, reading order and a screen reader.
 - [How To Meet WCAG Quick Reference](https://www.w3.org/WAI/WCAG21/quickref/)
 - [Introduction to Web Accessibility](https://www.udacity.com/course/web-accessibility--ud891)
 - [Manual Accessibility Testing: How You Can Check Website Accessibility](https://equalizedigital.com/accessibility-checker/documentation/)
