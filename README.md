@@ -538,6 +538,7 @@ This is a list, in no particular order, of people to follow who contribute great
 - [Not so Super Mario](https://www.youtube.com/watch?v=DvaPRlZtfyc)
 - [Open Color](https://yeun.github.io/open-color)
 - [Open Source Accessibility Resources](https://accessibility.civicactions.com/)
+- [PDF Accessibility Benchmark 2026](https://github.com/wcagdoc/pdf-accessibility-benchmark-2026) - Open empirical dataset (CC-BY-4.0 / MIT) auditing 3,022 real-world public PDFs across PDF/UA-1 structural compliance and 240-DPI WCAG 1.4.3 color contrast.
 - [Reasonable Colors](https://reasonable.work/colors/)
 - [Stories of Web Users](https://www.w3.org/WAI/people-use-web/user-stories/)
 - [Skip Links](https://github.com/Muhnad/skip-links)
